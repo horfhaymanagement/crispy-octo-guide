@@ -1,0 +1,424 @@
+/* UNIVERSAL */
+body {
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+body::before {
+    background-color: black;
+    content: "";
+    position: absolute;
+    width: 70%;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+    opacity: 0.7;
+}
+
+
+
+/* Navbar */
+#navbar {
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 0px;
+}
+
+#navbar::before {
+    content: "";
+    background-color: white;
+    border-radius: 70px;
+    position: absolute;
+    height: 110%;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.1;
+}
+
+#navbar ul li {
+    float: left;
+    list-style: none;
+    margin: 0 30px;
+    font-size: 1.2rem;
+    font-family: "Capriola", sans-serif;
+}
+
+#navbar ul li a {
+    transition: all 0.5s;
+    position: relative;
+    top: 4px;
+    display: block;
+    padding: 10px 13px;
+    text-decoration: none;
+    color: white;
+}
+
+#navbar ul li a:hover {
+    background-color: black;
+    color: red;
+    border-radius: 50px;
+    font-size: 1.1rem;
+}
+
+/* HOME SECTION */
+
+.home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: url('bg.png') no-repeat center center/cover;
+    z-index: -2;
+}
+
+.home {
+    text-align: center;
+    color: white;
+    padding-top: 150px;
+}
+
+.home h2 {
+    font-family: "Capriola", sans-serif;
+    font-size: 2rem;
+}
+
+.home p {
+    font-family: "Ubuntu", sans-serif;
+    padding: 10px 40px;
+    font-size: 1rem;
+}
+
+.btn {
+    padding: 20px 150px;
+    border-radius: 50px;
+    background-color: black;
+    color: red;
+    border: 2px solid red;
+    margin-left: 550px;
+}
+.btn:hover{
+    color: orange;
+    border: 2px solid orange;
+    padding: 23px 153px;
+    transition: all ease-in-out 1s;
+}
+
+.hr1{
+    position: relative;
+    top: 50px;
+}
+
+/* BOOK NOW */
+.restaurant{
+    text-align: center;
+    padding: 100px;
+}
+
+.box{
+    position: relative;
+    top: 25px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 0px 70px;
+    background-color: black;
+    border: 2px solid red;
+    width: 50%;
+    margin: auto;
+}
+.box:hover{
+    border: 2px solid orange;
+    transition: all ease-in-out 1s;
+}
+
+.box h2 {
+    font-family: "Capriola", sans-serif;
+}
+.box p{
+    font-family: "Ubuntu", sans-serif;
+    padding: 0px 40px;
+}
+
+/* BOOKNIG FORM */
+#name{
+    width: 40%;
+    height: 20px;
+    border-radius: 5px;
+}
+#name:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#name1{
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 210px;
+    display: inline-block;
+}
+#name1:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-7.5px);
+}
+#number{
+    width: 40%;
+    height: 20px;
+    border-radius: 5px;
+    position: relative;
+    top: 15px;
+}
+#number:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#number1{
+    display: inline-block;
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 185px;
+    position: relative;
+    top: 15px;
+}
+#number1:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-5.5px);
+}
+#time{
+    width: 40%;
+    height: 20px;
+    border-radius: 5px;
+    position: relative;
+    top: 30px;
+}
+#time:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#time1{
+    display: inline-block;
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 215px;
+    position: relative;
+    top: 30px;
+}
+#time1:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-6px);
+}
+#phone{
+    width: 40%;
+    height: 20px;
+    border-radius: 5px;
+    position: relative;
+    top: 45px;
+}
+#phone:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#phone1{
+    display: inline-block;
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 195px;
+    position: relative;
+    top: 45px;
+}
+#phone1:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-6px);
+}
+
+
+.btn2{
+    margin-top: 100px;
+    padding: 10px;
+    width: 40%;
+    border-radius: 10px;
+    border: 2px solid red;
+    background-color: black;
+    color: red;
+}
+.btn2:hover{
+    border: 2px solid orange;
+    color: orange;
+    background-color: black;
+    transition: all ease-in-out 1s;
+}
+
+.hr2{
+    position: relative;
+    top: 1px;
+}
+
+/* ORDER NOW */
+.online{
+    text-align: center;
+    padding: 100px;
+}
+
+.offline{
+    position: relative;
+    top: 25px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 0px 70px;
+    background-color: black;
+    border: 2px solid red;
+    width: 50%;
+    margin: auto;
+}
+.offline:hover{
+    border: 2px solid orange;
+    transition: all ease-in-out 1s;
+}
+.offline h2{
+    font-family: "Capriola", sans-serif;
+}
+.offline p{
+    font-family: "Ubuntu", sans-serif;
+    padding: 0px 40px;
+}
+.offline label{
+    font-family: "Ubuntu", sans-serif;
+}
+
+#names{
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 210px;
+    display: inline-block;
+}
+#names:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-7.5px);
+}
+#names1{
+    width: 40%;
+    height: 20px;
+    border-radius: 5px;
+}
+#names1:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#phones{
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 205px;
+    position: relative;
+    top: 10px;
+    display: inline-block;
+}
+#phones:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-7.5px);
+}
+#phones1{
+    width: 40%;
+    height: 20px;
+    border-radius: 5px;
+    position: relative;
+    top: 10px;
+}
+#phones1:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#address{
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 205px;
+    position: relative;
+    top: 20px;
+    display: inline-block;
+}
+#address:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-7.5px);
+}
+#address1{
+    width: 40%;
+    height: 120px;
+    border-radius: 5px;
+    position: relative;
+    top: 20px;
+}
+#address1:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+#orders{
+    font-family: "Ubuntu", sans-serif;
+    margin-right: 205px;
+    position: relative;
+    top: 30px;
+    display: inline-block;
+}
+#orders:hover{
+    transition: all ease-in-out 0.4s;
+    font-size: 1.1rem;
+    transform: translateX(-7.5px);
+}
+#orders1{
+    width: 40%;
+    height: 120px;
+    border-radius: 5px;
+    position: relative;
+    top: 30px;
+}
+#orders1:hover{
+    background-color: rgb(211, 211, 211);
+    width: 43%;
+    transition: all ease-in-out 0.5s;
+}
+
+.btn3{
+    margin-top: 80px;
+    padding: 10px;
+    width: 40%;
+    border-radius: 10px;
+    border: 2px solid red;
+    background-color: black;
+    color: red;
+}
+.btn3:hover{
+    border: 2px solid orange;
+    color: orange;
+    background-color: black;
+    transition: all ease-in-out 1s;
+}
+.hr4{
+    margin-bottom: 10px;
+}
+
+/* FOOTER SECTION */
+.ftr{
+    background-color: orange;
+    color: black;
+    font-family: "Capriola", sans-serif;
+    font-size: 18px;
+    text-align: center;
+}
+
+span{
+    color: red;
+}
+span1{
+    color: orange;
+}
+span2{
+    color: green;
+}

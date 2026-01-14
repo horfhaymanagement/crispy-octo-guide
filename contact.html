@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Bree+Serif&family=Capriola&family=Google+Sans+Code&family=Patrick+Hand&family=Saira+Stencil+One&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" media="screen and (max-width: 1492px)" href="contactphone.css">
+</head>
+
+<body>
+    <section class="navigation">
+        <div id="container">
+            <div id="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="home">
+        <h2>Get in <span>Touch</span> With <span1>Flavor</span1></h2>
+        <p>Welcome to a place where <span2>Your words</span2> matter as much as our recipes. At <span>Our restaurant</span>, we don’t just <span1>Serve
+            food</span1>, we build <span1>Strong and lasting connections with every customer</span1> who chooses us. This contact space is
+            <span2>Designed</span2> to give you an easy and <span>Comfortable</span> way to reach out whenever you need. Whether you want to ask
+            about <span1>Our menu</span1>, share your <span2>Experience</span2>, or place a <span>Special request</span>, we are always here to <span1>Listen carefully</span1>.
+            <span2>Every message</span2> you send is received by a dedicated team that values your <span>Time and trust</span>. We believe honest
+            communication helps us <span1>Understand your needs better and serve you in the best possible way</span1>. Your feedback
+            <span2>Plays an important role</span2> in shaping our services and improving our <span>Quality</span> every day. From <span1>Compliments to
+            suggestions</span1>, we welcome all thoughts with <span2>Respect and appreciation</span2>. Our goal is to respond <span>Quickly and
+            clearly</span> so you never feel ignored. We treat <span1>Every customer message</span1> with the same care as we treat our food.
+            <span2>Building trust</span2> through clear communication is part of our <span>Promise</span> to you. This is not just a <span1>Contact form</span1>,
+            it is a <span2>Direct bridge between you and our kitchen</span2>. We want you to feel <span>Confident reaching</span> out at any time.
+            Your <span1>Satisfaction</span1> means <span2>Everything to us</span2>, and your <span>Voice truly matters</span>. By staying connected, you help us
+            grow <span1>Stronger as a brand</span1>. We are committed to <span2>Transparency, friendliness, and reliability</span2> in every response.
+            Our team <span>Works hard</span> to make sure your concerns are resolved smoothly. <span1>Thank you for choosing us</span1> and trusting
+            us with your <span2>Moments and meals</span2>. We look <span>Forward to hearing from you and serving you</span> better every day.</p>
+    </section>
+    <button class="btn">Order Now</button>
+    <hr class="hr1">
+
+    <section class="restaurant">
+        <div class="box">
+            <h2><span>Book Now</span>!</h2>
+            <p>After booking, <span1>Your message</span1> will be sent to <span2>Horfhay’s Meals Management</span2>, and they will have <span>Your table</span>
+                fully prepared <span1>Before your arrival</span1>.</p>
+            <form action="backend.php">
+                <label for="name" id="name1">Name:</label>
+                <div>
+                    <input type="name" name="name" id="name" placeholder="Enter Your Name">
+                </div>
+                <label for="number" id="number1">Members:</label>
+                <div>
+                    <input type="number" name="number" id="number" placeholder="Your Total Members">
+                </div>
+                <label for="time" id="time1">Time:</label>
+                <div>
+                    <input type="time" name="time" id="time" placeholder="Enter Your Time">
+                </div>
+                <label for="phone" id="phone1">Number:</label>
+                <div>
+                    <input type="number" name="phone" id="phone" placeholder="Your Phone Number">
+                </div>
+                <button class="btn2">
+                    Book Now
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <hr class="hr2">
+    <section class="online">
+        <div class="offline">
+            <h2><span>Order Now</span>!</h2>
+            <p>As soon as you <span1>Place your order</span1>, it is instantly sent to <span2>Horfhay’s Kitchen</span2>, where our team begins <span>Preparing it right away</span>. Your order will be <span1>Carefully handled and delivered</span1> to you on time.</p>
+        <form action="backend.php">
+            <label for="names1" id="names">Name:</label>
+            <div>
+                <input type="name" name="name" id="names1" placeholder="Enter Your Name">
+            </div>
+            <label for="phones1" id="phones">Phone:</label>
+            <div>
+                <input type="number" name="number" id="phones1" placeholder="Phone Number">
+            </div>
+            <label for="address1" id="address">Adress:</label>
+            <div>
+                <textarea name="textarea" rows="10" cols="30" id="address1" placeholder="Your Home Address"></textarea>
+            </div>
+            <label for="orders1" id="orders"> Order:</label>
+        <div>
+            <textarea name="textarea" rows="10" cols="30" id="orders1" placeholder="Enter Your Orders"></textarea>
+        </div>
+        </form>
+        <button class="btn3"> Send To Kitchen! </button>
+    </section>
+    </div>
+    <hr class="hr4">
+    <footer class="ftr">www.horfhaymeals.com &copy; All Rights Are Reserved!</footer>
+</body>
+</html>

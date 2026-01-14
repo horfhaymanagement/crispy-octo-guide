@@ -1,0 +1,210 @@
+/* CSS RESET */
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* horizontal scroll ko remove karta hai */
+}
+
+/* NAVIGATION BAR */
+#navbar{
+    margin: 12px 10px;
+}
+#navbar ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+#navbar ul li {
+    margin: 2px 8px;
+}
+
+#navbar ul li a {
+    font-family: "Ubuntu", sans-serif;
+    font-size: 1rem;
+}
+
+/* HOME SECTION */
+.home h2 {
+    font-family: "Capriola", sans-serif;
+    font-size: 1.5rem;
+}
+
+.home p {
+    font-family: "Ubuntu", sans-serif;
+    padding: 10px 5px;
+    font-size: 12px;
+}
+
+.btn {
+    display: none;
+}
+
+/* BOX 1 */
+.restaurant{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px;
+    /* margin: auto; */
+}
+
+.box{
+    width: 160%;
+    margin: auto;
+}
+
+
+.box h2 {
+    font-family: "Capriola", sans-serif;
+}
+.box p{
+    font-family: "Ubuntu", sans-serif;
+    padding: 0px 5px;
+}
+
+#name{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#number{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#time{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#phone{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+.online{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px;
+    /* margin: auto; */
+}
+
+.offline{
+    width: 160%;
+    margin: auto;
+}
+
+
+.offline h2 {
+    font-family: "Capriola", sans-serif;
+}
+.offline p{
+    font-family: "Ubuntu", sans-serif;
+    padding: 0px 5px;
+}
+
+#names{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#names1{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#phones{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#phones1{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#address{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#address1{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#orders{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+#orders1{
+    width: 60%;
+    height: 20px;
+    border-radius: 5px;
+}
+
+.ftr{
+    font-size: 10px;
+}
+
+@media (max-width: 465px){
+    #name1{
+        display: none;
+}
+    #number1{
+        display: none;
+}
+    #time1{
+        display: none;
+}
+    #phone1{
+        display: none;
+}
+    #names{
+        display: none;
+}
+    #phones{
+        display: none;
+}
+    #address{
+        display: none;
+}
+    #orders{
+        display: none;
+}
+}
+
+@media (max-width: 1493px){
+    #name1{
+        display: none;
+}
+    #number1{
+        display: none;
+}
+    #time1{
+        display: none;
+}
+    #phone1{
+        display: none;
+}
+    #names{
+        display: none;
+}
+    #phones{
+        display: none;
+}
+    #address{
+        display: none;
+}
+    #orders{
+        display: none;
+}
+}
